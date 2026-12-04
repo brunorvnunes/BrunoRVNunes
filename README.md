@@ -19,7 +19,7 @@ Technology student focused on Software Development, Industrial Automation and El
 
 Interested in developing practical solutions, integrating hardware and software, and exploring technologies that improve industrial and computational systems.
 
-`PRECISION` // `LOGIC` // `INNOVATION` // `DEVELOPMENT`
+`PRECISION` // `LOGIC` // `INNOVATION` // `DEVELOPMENT` // `Sturmtiger!`
 
 ---
 
