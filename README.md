@@ -1,7 +1,7 @@
 # `BRUNO // TACTICAL SYSTEMS`
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-the-badge&logo=statuspage&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-the-badge\&logo=statuspage\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-the-badge&logo=statuspage&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-thebadge\&logo=statuspage\&logoColor=white)"/>
 &#x20; \<img src="[https://img.shields.io/badge/CLASSIFICATION-DEVELOPER-333333?style=for-the-badge](https://img.shields.io/badge/CLASSIFICATION-DEVELOPER-333333?style=for-the-badge)"/>
 &#x20; \<img src="[https://img.shields.io/badge/STATUS-ACTIVE-B08D57?style=for-the-badge](https://img.shields.io/badge/STATUS-ACTIVE-B08D57?style=for-the-badge)"/>
 \</p>
