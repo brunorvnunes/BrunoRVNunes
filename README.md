@@ -1,72 +1,67 @@
-# `BRUNO // TACTICAL SYSTEMS`
+# BRUNORVNunes
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-the-badge&logo=statuspage&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-thebadge\&logo=statuspage\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/CLASSIFICATION-DEVELOPER-333333?style=for-the-badge](https://img.shields.io/badge/CLASSIFICATION-DEVELOPER-333333?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-ACTIVE-B08D57?style=for-the-badge](https://img.shields.io/badge/STATUS-ACTIVE-B08D57?style=for-the-badge)"/>
-\</p>
+![System](https://img.shields.io/badge/SYSTEM-ONLINE-556B2F?style=for-the-badge)
+![Field](https://img.shields.io/badge/FIELD-TECHNOLOGY-343A32?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT-B08D57?style=for-the-badge)
 
 ---
 
-### `[ 01 ] // OPERATOR PROFILE`
+## 01. OPERATOR PROFILE
 
-**Bruno Rafael**
+**Technology Student | Software Development | Industrial Automation**
 
-Technology student | Software Development | Industrial Automation
+Interested in programming, industrial technology, electronics and system development.
 
-Focused on developing systems, exploring technology and building practical solutions.
-
-> DISCIPLINE // PRECISION // DEVELOPMENT
+`DISCIPLINE // PRECISION // DEVELOPMENT`
 
 ---
 
-### `[ 02 ] // TECHNICAL ARSENAL`
+## 02. TECHNICAL ARSENAL
 
-| CATEGORY        | TECHNOLOGIES               |
-| :-------------- | :------------------------- |
-| PROGRAMMING     | Java · Python · JavaScript |
-| WEB DEVELOPMENT | HTML · CSS                 |
-| AUTOMATION      | Arduino · ESP32            |
-| DATABASE        | MySQL                      |
-| TOOLS           | Git · GitHub · VS Code     |
-
----
-
-### `[ 03 ] // ACTIVE OPERATIONS`
-
-**OPERATION 001 — YOUR SAFE HOUSE**
-
-IoT-based residential security system developed with Cisco Packet Tracer.
-
-**OPERATION 002 — MOTOR MONITORING**
-
-Arduino-based motor monitoring prototype.
-
-**OPERATION 003 — OVERDODGE FRENZY**
-
-Bullet hell game developed using JavaScript and p5.js.
+| CATEGORY | TECHNOLOGIES |
+|---|---|
+| PROGRAMMING | Java, Python, JavaScript |
+| WEB | HTML, CSS |
+| AUTOMATION | Arduino, ESP32 |
+| DATABASE | MySQL |
+| TOOLS | Git, GitHub, VS Code |
 
 ---
 
-### `[ 04 ] // MISSION OBJECTIVES`
+## 03. ACTIVE OPERATIONS
 
-- Develop advanced programming skills.
+**[ OP-001 ] YOUR SAFE HOUSE**
+
+IoT residential security system.
+
+**[ OP-002 ] MOTOR MONITORING**
+
+Arduino-based motor monitoring project.
+
+**[ OP-003 ] OVERDODGE FRENZY**
+
+Bullet hell game developed with JavaScript and p5.js.
+
+---
+
+## 04. MISSION OBJECTIVES
+
+- Improve programming skills.
+- Develop practical technological solutions.
 - Explore industrial automation.
-- Build practical technological solutions.
-- Improve software and hardware integration.
+- Integrate software and hardware.
 
 ---
 
-### `[ 05 ] // SYSTEM INFORMATION`
+## 05. SYSTEM INFORMATION
 
 ```text
-IDENTIFICATION : BRUNO
-FIELD          : TECHNOLOGY
-SPECIALIZATION : SOFTWARE / AUTOMATION
-ENVIRONMENT    : DEVELOPMENT
-STATUS         : CONTINUOUS LEARNING
+OPERATOR       : BRUNO
+SPECIALIZATION : TECHNOLOGY
+FIELD          : SOFTWARE / AUTOMATION
+STATUS         : ACTIVE LEARNING
 ```
 
 ---
 
-\<p align="center">   \<sub>END OF TRANSMISSION // BRUNO SYSTEMS\</sub> \</p>
+**END OF TRANSMISSION // BRUNO SYSTEMS**
