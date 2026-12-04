@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090B09,45:20251F,100:526747&height=180&section=header&text=BRUNORVNUNES&fontSize=42&fontColor=DCE5D2&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20%2F%20AUTOMATION%20%2F%20TECHNOLOGY&descAlignY=60&descSize=14)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=91A77A&background=090B09&width=700&lines=SYSTEM+INITIALIZED...;SOFTWARE+DEVELOPMENT;INDUSTRIAL+AUTOMATION;TECHNOLOGY+%2F+ELECTRONICS+%2F+SYSTEMS)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=91A77A&background=090B09&width=700&lines=SYSTEM+INITIALIZED...;SOFTWARE+DEVELOPMENT;INDUSTRIAL+AUTOMATION;TECHNOLOGY+%2F+ELECTRONICS+%2F+SYSTEMS;STURMTIGER)
 
 ![System](https://img.shields.io/badge/%E2%97%8F_SYSTEM-ONLINE-526747?style=for-the-badge&labelColor=090B09)
 ![Classification](https://img.shields.io/badge/CLASS-TECHNOLOGY-343D31?style=for-the-badge&labelColor=090B09)
@@ -19,7 +19,7 @@ Technology student focused on Software Development, Industrial Automation and El
 
 Interested in developing practical solutions, integrating hardware and software, and exploring technologies that improve industrial and computational systems.
 
-`PRECISION` // `LOGIC` // `INNOVATION` // `DEVELOPMENT` // `Sturmtiger!`
+`PRECISION` // `LOGIC` // `INNOVATION` // `DEVELOPMENT` 
 
 ---
 
