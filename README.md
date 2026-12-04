@@ -11,3 +11,14 @@
 **Technology Student | Software Development | Industrial Automation**
 
 Interested in programming, industrial technology, electronics and system development.
+
+---
+
+## 02. Works
+__________________________
+
+**# Calcular_E_Aprender**
+__________________________
+**# creeper.py**
+__________________________
+**# ELETRIC-MOTORS-MONITORING-AND-CONTROL-SYSTEM
