@@ -7,6 +7,18 @@
 ![System](https://img.shields.io/badge/%E2%97%8F_SYSTEM-ONLINE-526747?style=for-the-badge&labelColor=090B09)
 ![Classification](https://img.shields.io/badge/CLASS-TECHNOLOGY-343D31?style=for-the-badge&labelColor=090B09)
 ![Status](https://img.shields.io/badge/STATUS-DEVELOPMENT-91A77A?style=for-the-badge&labelColor=090B09)
+## MILITARY IDENTIFICATION
+
+<p align="center">
+  <img src="./gefreiter-emblem.png" width="180" alt="Gefreiter Tactical Emblem"/>
+</p>
+
+<p align="center">
+  <strong>GEFREITER // TACTICAL UNIT</strong><br/>
+  <sub>IDENTIFICATION • DISCIPLINE • PRECISION</sub>
+</p>
+
+---
 
 ---
 
